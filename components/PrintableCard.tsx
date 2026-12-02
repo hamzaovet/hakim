@@ -24,13 +24,13 @@ export default function PrintableCard({ settings, onClose }: PrintableCardProps)
   const [appQrUrl, setAppQrUrl] = useState<string>("");
   const [viewMode, setViewMode] = useState<"stand" | "pocket">("stand");
 
-  const phone = settings?.hotline || settings?.hadayekPhone || "0224644355";
+  const phone = settings?.hotline || settings?.hadayekPhone || "01145899775";
 
   useEffect(() => {
     const origin =
       typeof window !== "undefined"
         ? window.location.origin
-        : "https://hakim-salon.vercel.app";
+        : "https://hakim-rho.vercel.app";
 
     const cardTarget = `${origin}/card`;
     const installTarget = `${origin}/?source=hakim_app_install`;
@@ -304,7 +304,7 @@ export default function PrintableCard({ settings, onClose }: PrintableCardProps)
 
                 <div className="flex justify-between items-end text-[9px] text-slate-600 font-mono border-t border-slate-100 pt-1.5 relative z-10">
                   <span className="font-bold text-slate-900">{phone}</span>
-                  <span className="text-rose-700 font-bold">hakim-salon.vercel.app</span>
+                  <span className="text-rose-700 font-bold">hakim-rho.vercel.app</span>
                 </div>
               </div>
 

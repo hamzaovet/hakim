@@ -93,7 +93,7 @@ export default function CashierPosPage() {
   // Generate Crisp QR Code for the receipt
   useEffect(() => {
     if (lastPrintedTicket) {
-      const origin = typeof window !== "undefined" ? window.location.origin : "https://hakim-salon.vercel.app";
+      const origin = typeof window !== "undefined" ? window.location.origin : "https://hakim-rho.vercel.app";
       const qrData = `${origin}/receipt?ticket=${lastPrintedTicket.ticketNumber || lastPrintedTicket.id}&amount=${lastPrintedTicket.finalAmount}`;
       QRCode.toDataURL(qrData, {
         width: 180,
@@ -974,7 +974,7 @@ export default function CashierPosPage() {
           <div style="font-size: 9px; font-weight: 700; letter-spacing: 0.5px; margin-top: 1px;">${brandSub}</div>
           <div style="font-size: 9.5px; margin-top: 2px;">${ticket.branch?.name || "فرع حدائق القبة الملكي"}</div>
           <div style="font-size: 9px; color: #333;">37 شارع الجراج، حدائق القبة، القاهرة</div>
-          <div style="font-size: 9.5px; font-weight: bold; margin-top: 1px;">هاتف وواتساب: 0224644355</div>
+          <div style="font-size: 9.5px; font-weight: bold; margin-top: 1px;">هاتف وواتساب: ${settings?.hotline || settings?.whatsappNumber || "01145899775"}</div>
         </div>
 
         <div class="dashed-line"></div>
@@ -1294,7 +1294,7 @@ export default function CashierPosPage() {
             <h1 class="brand-title">بيوتي صالون حكيم للسيدات VIP</h1>
             <h2 class="brand-sub">${brandName}</h2>
             <p style="font-size: 11px; color: #555; margin-top: 3px;">
-              فرع: ${ticket.branch?.name || "حدائق القبة"} • الخط الساخن: 0224644355 - 0224644355
+              فرع: ${ticket.branch?.name || "حدائق القبة"} • هاتف وواتساب: ${settings?.hotline || settings?.whatsappNumber || "01145899775"}
             </p>
           </div>
           <div class="invoice-badge">
@@ -1449,7 +1449,7 @@ ${servicesText ? `*الخدمات:* \n${servicesText}\n` : ""}${productsText ? `
 💳 *طريقة الدفع:* ${ticket.paymentMethod === "CASH" ? "نقداً (كاش)" : ticket.paymentMethod === "CARD" ? "بطاقة بنكية (فيزا)" : ticket.paymentMethod === "INSTAPAY" ? "انستاباي" : "محفظة إلكترونية"}
 --------------------------------
 سعدنا جداً بخدمتكم في بيوتي صالون حكيم للسيدات VIP، نورتنا يا فندم! ✨
-📞 خدمة العملاء والحجز: 0224644355 - 0224644355`;
+📞 خدمة العملاء والحجز: ${settings?.hotline || settings?.whatsappNumber || "01145899775"}`;
 
     window.open(`https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`, "_blank");
   };
@@ -3374,7 +3374,7 @@ ${servicesText ? `*الخدمات:* \n${servicesText}\n` : ""}${productsText ? `
                 {lastPrintedTicket.branch?.name || "فرع حدائق القبة - القاهرة"}
               </p>
               <p className="text-[9px] text-gray-600">
-                37 شارع الجراج، حدائق القبة، القاهرة • ت: 0224644355
+                37 شارع الجراج، حدائق القبة، القاهرة • ت: {settings?.hotline || settings?.whatsappNumber || "01145899775"}
               </p>
             </div>
 
@@ -3527,7 +3527,7 @@ ${servicesText ? `*الخدمات:* \n${servicesText}\n` : ""}${productsText ? `
             <div className="text-center text-[10px] space-y-1 pt-1.5 border-t border-black">
               <p className="font-bold">{settings?.receiptFooterNotes || "شكراً لزيارتكم بيوتي صالون حكيم للسيدات VIP 👑"}</p>
               <p className="font-mono font-black text-[10px]">
-                للحجز والاستفسار: 0224644355
+                للحجز والاستفسار: {settings?.hotline || settings?.whatsappNumber || "01145899775"}
               </p>
               <p className="text-[8.5px] text-gray-700">
                 📍 37 شارع الجراج، متفرع من شارع مصر والسودان، حدائق القبة، القاهرة

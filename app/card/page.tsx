@@ -34,7 +34,7 @@ type QrTargetMode = "install" | "website" | "maps";
 export default function HakimSmartCardPage() {
   const [settings, setSettings] = useState<any>(null);
   const [branch, setBranch] = useState<any>(null);
-  const [origin, setOrigin] = useState<string>("https://hakim-salon.vercel.app");
+  const [origin, setOrigin] = useState<string>("https://hakim-rho.vercel.app");
 
   const [qrMode, setQrMode] = useState<QrTargetMode>("install");
   const [qrWebsiteUrl, setQrWebsiteUrl] = useState<string>("");
@@ -83,7 +83,7 @@ export default function HakimSmartCardPage() {
 
   const studioNameAr = settings?.salonNameAr || "بيوتي صالون حكيم للسيدات VIP - حدائق القبة";
   const studioNameEn = settings?.salonNameEn || "BEAUTY SALON HAKIM";
-  const phone = settings?.hotline || settings?.hadayekPhone || "0224644355";
+  const phone = settings?.hotline || settings?.hadayekPhone || "01145899775";
   const whatsapp = settings?.whatsappNumber || phone;
   const address =
     branch?.address || "37 شارع الجراج، متفرع من شارع مصر والسودان، حدائق القبة، القاهرة";
@@ -92,7 +92,7 @@ export default function HakimSmartCardPage() {
 
   useEffect(() => {
     const base =
-      typeof window !== "undefined" ? window.location.origin : "https://hakim-salon.vercel.app";
+      typeof window !== "undefined" ? window.location.origin : "https://hakim-rho.vercel.app";
 
     QRCode.toDataURL(`${base}/?source=hakim_app_install`, {
       width: 520,

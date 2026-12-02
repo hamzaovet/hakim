@@ -197,8 +197,8 @@ export default function HakimHomePage() {
   }, [customer?.id]);
 
   const mainBranch = branches[0] || null;
-  const salonPhone = settings?.hotline || mainBranch?.phone || "0224644355";
-  const salonWhatsapp = settings?.whatsappNumber || mainBranch?.whatsapp || "0224644355";
+  const salonPhone = settings?.hotline || mainBranch?.phone || "01145899775";
+  const salonWhatsapp = settings?.whatsappNumber || mainBranch?.whatsapp || "01145899775";
   const salonAddress = mainBranch?.address || "37 شارع الجراج، حدائق القبة، القاهرة، القاهرة";
   const mapsUrl = mainBranch?.googleMapsUrl || settings?.facebookUrl || "https://share.google/TjgjC0Uu23ByZY5Hz";
 

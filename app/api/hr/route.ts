@@ -68,7 +68,7 @@ export async function GET(req: Request) {
               data: {
                 fullName: spec.name,
                 nationalId: `29${Math.floor(100000000000 + Math.random() * 899999999999)}`,
-                phone: spec.phone || "0224644355",
+                phone: spec.phone || "01145899775",
                 jobTitle: spec.title || "خبير خبيرة تجميلة وتصفيف VIP",
                 department: dept,
                 branchId: spec.branchId,

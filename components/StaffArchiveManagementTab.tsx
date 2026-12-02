@@ -1162,8 +1162,8 @@ export default function StaffArchiveManagementTab({
 
             {/* Footer Contact */}
             <div className="pt-3 border-t border-slate-200 text-[11px] text-slate-500 flex items-center justify-between">
-              <span>فرع حدائق القبة: 0224644355</span>
-              <span>فرع مدينة نصر: 0224644355</span>
+              <span>فرع حدائق القبة: 01145899775</span>
+              <span>37 شارع الجراج • بيوتي صالون حكيم</span>
             </div>
           </div>
 

@@ -34,7 +34,7 @@ export default function CardQRModal({
   hotline,
   address = "37 شارع الجراج، حدائق القبة، القاهرة، القاهرة",
 }: CardQRModalProps) {
-  const displayPhone = phone || hotline || hadayekPhone || "0224644355";
+  const displayPhone = phone || hotline || hadayekPhone || "01145899775";
   const [webQr, setWebQr] = useState<string>("");
   const [appQr, setAppQr] = useState<string>("");
   const [careersQr, setCareersQr] = useState<string>("");

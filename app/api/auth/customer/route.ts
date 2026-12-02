@@ -43,8 +43,8 @@ async function sendOtpEmail(toEmail: string, code: string, customerName: string)
           </div>
 
           <div style="margin-top: 25px; font-size: 11px; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 15px;">
-            <p style="margin: 5px 0;">💈 بيوتي صالون حكيم للسيدات VIP: 37 شارع الجراج، حدائق القبة، القاهرة، القاهرة • 0224644355</p>
-            <p style="margin: 5px 0;">⏰ يومياً من الثلاثاء إلى الأحد (1:00 ظهراً - 1:00 صباحاً) • العطلة الأسبوعية: الإثنين</p>
+            <p style="margin: 5px 0;">🌸 بيوتي صالون حكيم للسيدات VIP: 37 شارع الجراج، متفرع من شارع مصر والسودان، حدائق القبة، القاهرة • 01145899775</p>
+            <p style="margin: 5px 0;">⏰ يومياً في استقبالكم من 11:00 صباحاً حتى 10:00 مساءً</p>
           </div>
         </div>
       `,

@@ -214,10 +214,10 @@ export default function AdminPage() {
     salonNameAr: "بيوتي صالون حكيم للسيدات VIP (بيوتي صالون حكيم & جناح العناية الملكي)",
     salonNameEn: "BEAUTY SALON HAKIM",
     logoUrl: "/hakim-logo.jpg",
-    hadayekPhone: "0224644355",
-    nasrCityPhone: "0224644355",
-    hotline: "0224644355",
-    whatsappNumber: "0224644355",
+    hadayekPhone: "01145899775",
+    nasrCityPhone: "01145899775",
+    hotline: "01145899775",
+    whatsappNumber: "01145899775",
     facebookUrl: "https://www.facebook.com/HakimBeautyHadayek",
     instagramUrl: "https://share.google/TjgjC0Uu23ByZY5Hz",
     defaultOpenHour: "11:00 AM",
@@ -348,8 +348,8 @@ export default function AdminPage() {
     name: "",
     code: "",
     address: "",
-    phone: "0224644355",
-    whatsapp: "0224644355",
+    phone: "01145899775",
+    whatsapp: "01145899775",
   });
 
   // User Modal (Create & Full Edit)
@@ -1687,8 +1687,8 @@ export default function AdminPage() {
           name: "",
           code: "",
           address: "",
-          phone: "0224644355",
-          whatsapp: "0224644355",
+          phone: "01145899775",
+          whatsapp: "01145899775",
         });
         showToast("success", "تم إضافة الفرع الجديد بنجاح 📍");
       } else {
@@ -4970,7 +4970,7 @@ export default function AdminPage() {
                         type="text"
                         value={settingsForm.hotline}
                         onChange={(e) => setSettingsForm({ ...settingsForm, hotline: e.target.value })}
-                        placeholder="0224644355"
+                        placeholder="01145899775"
                         className="w-full py-2 px-3 rounded-xl bg-slate-100 border border-slate-200 text-rose-700 font-mono font-bold focus:border-rose-400"
                       />
                     </div>
@@ -4980,7 +4980,7 @@ export default function AdminPage() {
                         type="text"
                         value={settingsForm.whatsappNumber}
                         onChange={(e) => setSettingsForm({ ...settingsForm, whatsappNumber: e.target.value })}
-                        placeholder="0224644355"
+                        placeholder="01145899775"
                         className="w-full py-2 px-3 rounded-xl bg-slate-100 border border-slate-200 text-emerald-700 font-mono font-bold focus:border-rose-400"
                       />
                     </div>
@@ -4990,7 +4990,7 @@ export default function AdminPage() {
                         type="text"
                         value={settingsForm.hadayekPhone}
                         onChange={(e) => setSettingsForm({ ...settingsForm, hadayekPhone: e.target.value })}
-                        placeholder="0224644355"
+                        placeholder="01145899775"
                         className="w-full py-2 px-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-900 font-mono focus:border-rose-400"
                       />
                     </div>
@@ -5000,7 +5000,7 @@ export default function AdminPage() {
                         type="text"
                         value={settingsForm.nasrCityPhone}
                         onChange={(e) => setSettingsForm({ ...settingsForm, nasrCityPhone: e.target.value })}
-                        placeholder="0224644355"
+                        placeholder="01145899775"
                         className="w-full py-2 px-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-900 font-mono focus:border-rose-400"
                       />
                     </div>
@@ -5573,7 +5573,7 @@ export default function AdminPage() {
                   type="tel"
                   value={userForm.phone}
                   onChange={(e) => setUserForm({ ...userForm, phone: e.target.value })}
-                  placeholder="0224644355"
+                  placeholder="01145899775"
                   className="w-full py-2 px-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-900 font-mono focus:outline-none focus:border-rose-400"
                 />
               </div>
@@ -6126,7 +6126,7 @@ export default function AdminPage() {
                   required
                   value={branchForm.phone}
                   onChange={(e) => setBranchForm({ ...branchForm, phone: e.target.value, whatsapp: e.target.value })}
-                  placeholder="0224644355"
+                  placeholder="01145899775"
                   className="w-full py-2 px-3 rounded-xl bg-slate-100 border border-slate-200 text-slate-900 font-mono"
                 />
               </div>
@@ -6926,9 +6926,9 @@ export default function AdminPage() {
       <CardQRModal
         isOpen={showQrModal}
         onClose={() => setShowQrModal(false)}
-        hadayekPhone={settings?.hadayekPhone || "0224644355"}
-        nasrCityPhone={settings?.nasrCityPhone || "0224644355"}
-        hotline={settings?.hotline || "0224644355"}
+        hadayekPhone={settings?.hadayekPhone || "01145899775"}
+        nasrCityPhone={settings?.nasrCityPhone || "01145899775"}
+        hotline={settings?.hotline || "01145899775"}
       />
 
       {/* 9. PRINTER MANAGEMENT & DIAGNOSTICS MODAL */}

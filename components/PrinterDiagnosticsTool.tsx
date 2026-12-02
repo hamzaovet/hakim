@@ -310,7 +310,7 @@ export default function PrinterDiagnosticsTool({
             </tr>
             <tr>
               <td>الخط الساخن للمجموعة:</td>
-              <td class="val">0224644355</td>
+              <td class="val">01145899775</td>
             </tr>
           </table>
 
